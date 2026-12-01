@@ -1612,7 +1612,7 @@
       {
        "__type__": "QuestObjectiveSetLink",
        "__typeHash__": 730988871,
-       "dwDestinationPhaseUID": 141,
+       "dwDestinationPhaseUID": 160,
        "eLinkType": 1
       }
      ],
@@ -1997,7 +1997,7 @@
       {
        "__type__": "QuestObjectiveSetLink",
        "__typeHash__": 730988871,
-       "dwDestinationPhaseUID": 141,
+       "dwDestinationPhaseUID": 160,
        "eLinkType": 1
       }
      ],
@@ -2384,7 +2384,7 @@
       {
        "__type__": "QuestObjectiveSetLink",
        "__typeHash__": 730988871,
-       "dwDestinationPhaseUID": 152,
+       "dwDestinationPhaseUID": 163,
        "eLinkType": 1
       }
      ],
@@ -2589,7 +2589,7 @@
             "dwType": 234160671,
             "eParamType": 6,
             "dwStringHash": 0,
-            "szString": "BOSS_Beast_Multiplayer"
+            "szString": "BOSS_BeastInIce_Multiplayer"
            }
           ]
          },
@@ -2718,7 +2718,7 @@
             "dwType": 234160671,
             "eParamType": 6,
             "dwStringHash": 0,
-            "szString": "BOSS_Beast_SinglePlayer"
+            "szString": "BOSS_BeastInIce_SinglePlayer"
            }
           ]
          },
@@ -3010,6 +3010,132 @@
      },
      "arQuestItemsToRemove": [],
      "snoFirstTimeRewardDisplayItem": null
+    },
+    {
+     "__type__": "QuestObjectiveSet",
+     "__typeHash__": 297390777,
+     "dwUID": 155,
+     "ptLink": [],
+     "arCallbacks": [
+      {
+       "__type__": "QuestCallback",
+       "__typeHash__": 3067360607,
+       "dwUID": 156,
+       "dwFlags": 0,
+       "nNeeded": 1,
+       "tScriptMessageMap": {
+        "__type__": "ScriptMessageMap",
+        "__typeHash__": 2935055576,
+        "eEventType": 32,
+        "dwListenerFlags": 0,
+        "snoCondition": null,
+        "unk_c3ba01d": 0,
+        "flCooldownSeconds": 0,
+        "arEventFilters": [
+         {
+          "__type__": "ScriptMessageMapFilter",
+          "__typeHash__": 3179414430,
+          "tKey": 1387993843,
+          "eVariableType": 1,
+          "pMessageFilter": [
+           {
+            "__type__": "ScriptEventParamPlayer",
+            "__typeHash__": 106673333,
+            "dwType": 106673333,
+            "eParamType": 7,
+            "bIsPlayer": 1
+           }
+          ]
+         },
+         {
+          "__type__": "ScriptMessageMapFilter",
+          "__typeHash__": 3179414430,
+          "tKey": 1072510348,
+          "eVariableType": 1,
+          "pMessageFilter": [
+           {
+            "__type__": "ScriptEventParamActor",
+            "__typeHash__": 1286645889,
+            "dwType": 1286645889,
+            "eParamType": 4,
+            "snoActor": {
+             "__raw__": 2597634,
+             "__group__": 1,
+             "__type__": "DT_SNO",
+             "__typeHash__": 2764331143,
+             "__targetFileName__": "base/meta/Actor/EGB_Chest_BeastInIce_Tormented_Warplans.acr",
+             "groupName": "Actor",
+             "name": "EGB_Chest_BeastInIce_Tormented_Warplans"
+            }
+           }
+          ]
+         }
+        ],
+        "unk_492729e": [],
+        "dwEventEntryHash": 0
+       },
+       "eIndicatorType": 3,
+       "snoWorld": null,
+       "tRegionDefault": {
+        "__type__": "QuestCallbackRegion",
+        "__typeHash__": 2884204419,
+        "eType": 0,
+        "vPolygonPoints": [],
+        "vCenterPos": {
+         "x": 0,
+         "y": 0
+        },
+        "flRadius": 0,
+        "bValid": 0,
+        "bManuallySpecified": 0
+       },
+       "arRegionOverrides": [],
+       "nValidRegionOverrides": 0,
+       "arLevelAreas": [],
+       "arSubzones": [],
+       "eProgressDisplayStyle": 0,
+       "eProgressBarSource": 0,
+       "unk_301d18": 0,
+       "unk_896a0c5": {
+        "__type__": "UIImageHandleReference",
+        "__typeHash__": 1797021084,
+        "hImageHandle": 0
+       },
+       "unk_7dd76d1": 0,
+       "arSnonameTokens": [
+        {
+         "__raw__": 2597634,
+         "__group__": 1,
+         "__type__": "DT_SNO_NAME",
+         "__typeHash__": 3339108615,
+         "__targetFileName__": "base/meta/Actor/EGB_Chest_BeastInIce_Tormented_Warplans.acr",
+         "groupName": "Actor",
+         "name": "EGB_Chest_BeastInIce_Tormented_Warplans"
+        }
+       ],
+       "szFontColorOverride": "",
+       "snoOptionalPreloadCondition": null,
+       "unk_9c1ea4f": 0,
+       "vecPositionOffset": {
+        "x": 0,
+        "y": 0
+       },
+       "unk_9d6e5b3": 0,
+       "unk_b3ec93": 0,
+       "unk_5698d08": 0,
+       "unk_77b5dc7": 0,
+       "unk_146ba45": 0,
+       "snoHeaderDisplayCondition": null
+      }
+     ],
+     "bGiveFirstTimeReward": 0,
+     "tFirstTimeReward": {
+      "__type__": "QuestReward",
+      "__typeHash__": 3387295447,
+      "snoTrackedReward": null
+     },
+     "arQuestItemsToRemove": [],
+     "snoFirstTimeRewardDisplayItem": null
     }
    ],
    "dwAlternateTextPhaseUID": 4294967295,
@@ -3196,7 +3322,7 @@
             "dwType": 234160671,
             "eParamType": 6,
             "dwStringHash": 0,
-            "szString": "Beast_All_Chest_Open"
+            "szString": "BeastInIce_All_Chest_Open"
            }
           ]
          },
@@ -3679,402 +3805,6 @@
    "__type__": "QuestPhase",
    "__typeHash__": 1662164195,
    "dwType": 1662164195,
-   "dwUID": 152,
-   "dwFlags": 16,
-   "dwRestrictions": 0,
-   "unk_baaed01": 0,
-   "unk_3b0b41a": null,
-   "eType": 0,
-   "arCallbackSets": [
-    {
-     "__type__": "QuestObjectiveSet",
-     "__typeHash__": 297390777,
-     "dwUID": 153,
-     "ptLink": [
-      {
-       "__type__": "QuestObjectiveSetLink",
-       "__typeHash__": 730988871,
-       "dwDestinationPhaseUID": 127,
-       "eLinkType": 1
-      }
-     ],
-     "arCallbacks": [
-      {
-       "__type__": "QuestCallback",
-       "__typeHash__": 3067360607,
-       "dwUID": 154,
-       "dwFlags": 0,
-       "nNeeded": 1,
-       "tScriptMessageMap": {
-        "__type__": "ScriptMessageMap",
-        "__typeHash__": 2935055576,
-        "eEventType": 36,
-        "dwListenerFlags": 0,
-        "snoCondition": null,
-        "unk_c3ba01d": 0,
-        "flCooldownSeconds": 0,
-        "arEventFilters": [
-         {
-          "__type__": "ScriptMessageMapFilter",
-          "__typeHash__": 3179414430,
-          "tKey": 334654326,
-          "eVariableType": 7,
-          "pMessageFilter": [
-           {
-            "__type__": "ScriptEventParamString",
-            "__typeHash__": 234160671,
-            "dwType": 234160671,
-            "eParamType": 6,
-            "dwStringHash": 0,
-            "szString": "SUMMON_BELIAL_PHASE"
-           }
-          ]
-         },
-         {
-          "__type__": "ScriptMessageMapFilter",
-          "__typeHash__": 3179414430,
-          "tKey": 2197444774,
-          "eVariableType": 1,
-          "pMessageFilter": [
-           {
-            "__type__": "ScriptEventParamAllowAny",
-            "__typeHash__": 1295852463,
-            "dwType": 1295852463,
-            "eParamType": 0
-           }
-          ]
-         },
-         {
-          "__type__": "ScriptMessageMapFilter",
-          "__typeHash__": 3179414430,
-          "tKey": 2344914334,
-          "eVariableType": 11,
-          "pMessageFilter": [
-           {
-            "__type__": "ScriptEventParamAllowAny",
-            "__typeHash__": 1295852463,
-            "dwType": 1295852463,
-            "eParamType": 0
-           }
-          ]
-         }
-        ],
-        "unk_492729e": [],
-        "dwEventEntryHash": 0
-       },
-       "eIndicatorType": 3,
-       "snoWorld": null,
-       "tRegionDefault": {
-        "__type__": "QuestCallbackRegion",
-        "__typeHash__": 2884204419,
-        "eType": 0,
-        "vPolygonPoints": [],
-        "vCenterPos": {
-         "x": 0,
-         "y": 0
-        },
-        "flRadius": 0,
-        "bValid": 0,
-        "bManuallySpecified": 0
-       },
-       "arRegionOverrides": [],
-       "nValidRegionOverrides": 0,
-       "arLevelAreas": [],
-       "arSubzones": [],
-       "eProgressDisplayStyle": 0,
-       "eProgressBarSource": 0,
-       "unk_301d18": 0,
-       "unk_896a0c5": {
-        "__type__": "UIImageHandleReference",
-        "__typeHash__": 1797021084,
-        "hImageHandle": 0
-       },
-       "unk_7dd76d1": 0,
-       "arSnonameTokens": [],
-       "szFontColorOverride": "",
-       "snoOptionalPreloadCondition": null,
-       "unk_9c1ea4f": 0,
-       "vecPositionOffset": {
-        "x": 0,
-        "y": 0
-       },
-       "unk_9d6e5b3": 0,
-       "unk_b3ec93": 0,
-       "unk_5698d08": 0,
-       "unk_77b5dc7": 0,
-       "unk_146ba45": 0,
-       "snoHeaderDisplayCondition": null
-      }
-     ],
-     "bGiveFirstTimeReward": 0,
-     "tFirstTimeReward": {
-      "__type__": "QuestReward",
-      "__typeHash__": 3387295447,
-      "snoTrackedReward": null
-     },
-     "arQuestItemsToRemove": [],
-     "snoFirstTimeRewardDisplayItem": null
-    },
-    {
-     "__type__": "QuestObjectiveSet",
-     "__typeHash__": 297390777,
-     "dwUID": 155,
-     "ptLink": [
-      {
-       "__type__": "QuestObjectiveSetLink",
-       "__typeHash__": 730988871,
-       "dwDestinationPhaseUID": 86,
-       "eLinkType": 1
-      }
-     ],
-     "arCallbacks": [
-      {
-       "__type__": "QuestCallback",
-       "__typeHash__": 3067360607,
-       "dwUID": 156,
-       "dwFlags": 0,
-       "nNeeded": 1,
-       "tScriptMessageMap": {
-        "__type__": "ScriptMessageMap",
-        "__typeHash__": 2935055576,
-        "eEventType": 36,
-        "dwListenerFlags": 0,
-        "snoCondition": null,
-        "unk_c3ba01d": 0,
-        "flCooldownSeconds": 0,
-        "arEventFilters": [
-         {
-          "__type__": "ScriptMessageMapFilter",
-          "__typeHash__": 3179414430,
-          "tKey": 334654326,
-          "eVariableType": 7,
-          "pMessageFilter": [
-           {
-            "__type__": "ScriptEventParamString",
-            "__typeHash__": 234160671,
-            "dwType": 234160671,
-            "eParamType": 6,
-            "dwStringHash": 0,
-            "szString": "S08 SPAWN BB BELIAL"
-           }
-          ]
-         },
-         {
-          "__type__": "ScriptMessageMapFilter",
-          "__typeHash__": 3179414430,
-          "tKey": 2197444774,
-          "eVariableType": 1,
-          "pMessageFilter": [
-           {
-            "__type__": "ScriptEventParamAllowAny",
-            "__typeHash__": 1295852463,
-            "dwType": 1295852463,
-            "eParamType": 0
-           }
-          ]
-         },
-         {
-          "__type__": "ScriptMessageMapFilter",
-          "__typeHash__": 3179414430,
-          "tKey": 2344914334,
-          "eVariableType": 11,
-          "pMessageFilter": [
-           {
-            "__type__": "ScriptEventParamAllowAny",
-            "__typeHash__": 1295852463,
-            "dwType": 1295852463,
-            "eParamType": 0
-           }
-          ]
-         }
-        ],
-        "unk_492729e": [],
-        "dwEventEntryHash": 0
-       },
-       "eIndicatorType": 3,
-       "snoWorld": null,
-       "tRegionDefault": {
-        "__type__": "QuestCallbackRegion",
-        "__typeHash__": 2884204419,
-        "eType": 0,
-        "vPolygonPoints": [],
-        "vCenterPos": {
-         "x": 0,
-         "y": 0
-        },
-        "flRadius": 0,
-        "bValid": 0,
-        "bManuallySpecified": 0
-       },
-       "arRegionOverrides": [],
-       "nValidRegionOverrides": 0,
-       "arLevelAreas": [],
-       "arSubzones": [],
-       "eProgressDisplayStyle": 0,
-       "eProgressBarSource": 0,
-       "unk_301d18": 0,
-       "unk_896a0c5": {
-        "__type__": "UIImageHandleReference",
-        "__typeHash__": 1797021084,
-        "hImageHandle": 0
-       },
-       "unk_7dd76d1": 0,
-       "arSnonameTokens": [],
-       "szFontColorOverride": "",
-       "snoOptionalPreloadCondition": null,
-       "unk_9c1ea4f": 0,
-       "vecPositionOffset": {
-        "x": 0,
-        "y": 0
-       },
-       "unk_9d6e5b3": 0,
-       "unk_b3ec93": 0,
-       "unk_5698d08": 0,
-       "unk_77b5dc7": 0,
-       "unk_146ba45": 0,
-       "snoHeaderDisplayCondition": null
-      }
-     ],
-     "bGiveFirstTimeReward": 0,
-     "tFirstTimeReward": {
-      "__type__": "QuestReward",
-      "__typeHash__": 3387295447,
-      "snoTrackedReward": null
-     },
-     "arQuestItemsToRemove": [],
-     "snoFirstTimeRewardDisplayItem": null
-    },
-    {
-     "__type__": "QuestObjectiveSet",
-     "__typeHash__": 297390777,
-     "dwUID": 157,
-     "ptLink": [],
-     "arCallbacks": [
-      {
-       "__type__": "QuestCallback",
-       "__typeHash__": 3067360607,
-       "dwUID": 158,
-       "dwFlags": 0,
-       "nNeeded": 1,
-       "tScriptMessageMap": {
-        "__type__": "ScriptMessageMap",
-        "__typeHash__": 2935055576,
-        "eEventType": 66,
-        "dwListenerFlags": 0,
-        "snoCondition": null,
-        "unk_c3ba01d": 0,
-        "flCooldownSeconds": 0,
-        "arEventFilters": [
-         {
-          "__type__": "ScriptMessageMapFilter",
-          "__typeHash__": 3179414430,
-          "tKey": 1056035579,
-          "eVariableType": 8,
-          "pMessageFilter": [
-           {
-            "__type__": "ScriptEventParamGameTime",
-            "__typeHash__": 2308255985,
-            "dwType": 2308255985,
-            "eParamType": 12,
-            "eFilterInequality": 0,
-            "flTime": 0
-           }
-          ]
-         }
-        ],
-        "unk_492729e": [],
-        "dwEventEntryHash": 0
-       },
-       "eIndicatorType": 3,
-       "snoWorld": null,
-       "tRegionDefault": {
-        "__type__": "QuestCallbackRegion",
-        "__typeHash__": 2884204419,
-        "eType": 0,
-        "vPolygonPoints": [],
-        "vCenterPos": {
-         "x": 0,
-         "y": 0
-        },
-        "flRadius": 0,
-        "bValid": 0,
-        "bManuallySpecified": 0
-       },
-       "arRegionOverrides": [],
-       "nValidRegionOverrides": 0,
-       "arLevelAreas": [],
-       "arSubzones": [],
-       "eProgressDisplayStyle": 0,
-       "eProgressBarSource": 0,
-       "unk_301d18": 0,
-       "unk_896a0c5": {
-        "__type__": "UIImageHandleReference",
-        "__typeHash__": 1797021084,
-        "hImageHandle": 0
-       },
-       "unk_7dd76d1": 0,
-       "arSnonameTokens": [],
-       "szFontColorOverride": "",
-       "snoOptionalPreloadCondition": null,
-       "unk_9c1ea4f": 0,
-       "vecPositionOffset": {
-        "x": 0,
-        "y": 0
-       },
-       "unk_9d6e5b3": 0,
-       "unk_b3ec93": 0,
-       "unk_5698d08": 0,
-       "unk_77b5dc7": 0,
-       "unk_146ba45": 0,
-       "snoHeaderDisplayCondition": null
-      }
-     ],
-     "bGiveFirstTimeReward": 0,
-     "tFirstTimeReward": {
-      "__type__": "QuestReward",
-      "__typeHash__": 3387295447,
-      "snoTrackedReward": null
-     },
-     "arQuestItemsToRemove": [],
-     "snoFirstTimeRewardDisplayItem": null
-    }
-   ],
-   "dwAlternateTextPhaseUID": 4294967295,
-   "unk_f6ded77": {
-    "__type__": "UIImageHandleReference",
-    "__typeHash__": 1797021084,
-    "hImageHandle": 0
-   },
-   "unk_f84da79": {
-    "__type__": "UIImageHandleReference",
-    "__typeHash__": 1797021084,
-    "hImageHandle": 0
-   },
-   "snoAudioContext": null,
-   "unk_1907e03": 0,
-   "hOverrideIconTracked": 0,
-   "hOverrideIconUntracked": 0,
-   "snoOverrideParticleOverheadQuestProgressTracked": null,
-   "snoOverrideParticleOverheadQuestProgressUntracked": null,
-   "unk_564e7d5": 0,
-   "unk_eff642d": 0,
-   "unk_fc27941": 0,
-   "unk_e692de6": 0,
-   "dwBackgroundProgressBarSourceCallbackUID": 4294967295,
-   "dwForegroundProgressBarSourceCallbackUID": 4294967295,
-   "flProgressBarFlashThreshold": 0,
-   "unk_47f8481": {
-    "x": 0,
-    "y": 0,
-    "z": 0
-   },
-   "unk_ed8215b": null,
-   "unk_2928f33": null
-  },
-  {
-   "__type__": "QuestPhase",
-   "__typeHash__": 1662164195,
-   "dwType": 1662164195,
    "dwUID": 141,
    "dwFlags": 0,
    "dwRestrictions": 0,
@@ -4438,6 +4168,530 @@
         "unk_c3ba01d": 0,
         "flCooldownSeconds": 0,
         "arEventFilters": [],
+        "unk_492729e": [],
+        "dwEventEntryHash": 0
+       },
+       "eIndicatorType": 3,
+       "snoWorld": null,
+       "tRegionDefault": {
+        "__type__": "QuestCallbackRegion",
+        "__typeHash__": 2884204419,
+        "eType": 0,
+        "vPolygonPoints": [],
+        "vCenterPos": {
+         "x": 0,
+         "y": 0
+        },
+        "flRadius": 0,
+        "bValid": 0,
+        "bManuallySpecified": 0
+       },
+       "arRegionOverrides": [],
+       "nValidRegionOverrides": 0,
+       "arLevelAreas": [],
+       "arSubzones": [],
+       "eProgressDisplayStyle": 0,
+       "eProgressBarSource": 0,
+       "unk_301d18": 0,
+       "unk_896a0c5": {
+        "__type__": "UIImageHandleReference",
+        "__typeHash__": 1797021084,
+        "hImageHandle": 0
+       },
+       "unk_7dd76d1": 0,
+       "arSnonameTokens": [],
+       "szFontColorOverride": "",
+       "snoOptionalPreloadCondition": null,
+       "unk_9c1ea4f": 0,
+       "vecPositionOffset": {
+        "x": 0,
+        "y": 0
+       },
+       "unk_9d6e5b3": 0,
+       "unk_b3ec93": 0,
+       "unk_5698d08": 0,
+       "unk_77b5dc7": 0,
+       "unk_146ba45": 0,
+       "snoHeaderDisplayCondition": null
+      }
+     ],
+     "bGiveFirstTimeReward": 0,
+     "tFirstTimeReward": {
+      "__type__": "QuestReward",
+      "__typeHash__": 3387295447,
+      "snoTrackedReward": null
+     },
+     "arQuestItemsToRemove": [],
+     "snoFirstTimeRewardDisplayItem": null
+    }
+   ],
+   "dwAlternateTextPhaseUID": 4294967295,
+   "unk_f6ded77": {
+    "__type__": "UIImageHandleReference",
+    "__typeHash__": 1797021084,
+    "hImageHandle": 0
+   },
+   "unk_f84da79": {
+    "__type__": "UIImageHandleReference",
+    "__typeHash__": 1797021084,
+    "hImageHandle": 0
+   },
+   "snoAudioContext": null,
+   "unk_1907e03": 0,
+   "hOverrideIconTracked": 0,
+   "hOverrideIconUntracked": 0,
+   "snoOverrideParticleOverheadQuestProgressTracked": null,
+   "snoOverrideParticleOverheadQuestProgressUntracked": null,
+   "unk_564e7d5": 0,
+   "unk_eff642d": 0,
+   "unk_fc27941": 0,
+   "unk_e692de6": 0,
+   "dwBackgroundProgressBarSourceCallbackUID": 4294967295,
+   "dwForegroundProgressBarSourceCallbackUID": 4294967295,
+   "flProgressBarFlashThreshold": 0,
+   "unk_47f8481": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "unk_ed8215b": null,
+   "unk_2928f33": null
+  },
+  {
+   "__type__": "QuestPhase",
+   "__typeHash__": 1662164195,
+   "dwType": 1662164195,
+   "dwUID": 160,
+   "dwFlags": 0,
+   "dwRestrictions": 0,
+   "unk_baaed01": 0,
+   "unk_3b0b41a": null,
+   "eType": 0,
+   "arCallbackSets": [
+    {
+     "__type__": "QuestObjectiveSet",
+     "__typeHash__": 297390777,
+     "dwUID": 161,
+     "ptLink": [
+      {
+       "__type__": "QuestObjectiveSetLink",
+       "__typeHash__": 730988871,
+       "dwDestinationPhaseUID": 141,
+       "eLinkType": 1
+      }
+     ],
+     "arCallbacks": [
+      {
+       "__type__": "QuestCallback",
+       "__typeHash__": 3067360607,
+       "dwUID": 162,
+       "dwFlags": 0,
+       "nNeeded": 1,
+       "tScriptMessageMap": {
+        "__type__": "ScriptMessageMap",
+        "__typeHash__": 2935055576,
+        "eEventType": 74,
+        "dwListenerFlags": 0,
+        "snoCondition": null,
+        "unk_c3ba01d": 0,
+        "flCooldownSeconds": 0,
+        "arEventFilters": [],
+        "unk_492729e": [],
+        "dwEventEntryHash": 0
+       },
+       "eIndicatorType": 3,
+       "snoWorld": null,
+       "tRegionDefault": {
+        "__type__": "QuestCallbackRegion",
+        "__typeHash__": 2884204419,
+        "eType": 0,
+        "vPolygonPoints": [],
+        "vCenterPos": {
+         "x": 0,
+         "y": 0
+        },
+        "flRadius": 0,
+        "bValid": 0,
+        "bManuallySpecified": 0
+       },
+       "arRegionOverrides": [],
+       "nValidRegionOverrides": 0,
+       "arLevelAreas": [],
+       "arSubzones": [],
+       "eProgressDisplayStyle": 0,
+       "eProgressBarSource": 0,
+       "unk_301d18": 0,
+       "unk_896a0c5": {
+        "__type__": "UIImageHandleReference",
+        "__typeHash__": 1797021084,
+        "hImageHandle": 0
+       },
+       "unk_7dd76d1": 0,
+       "arSnonameTokens": [],
+       "szFontColorOverride": "",
+       "snoOptionalPreloadCondition": null,
+       "unk_9c1ea4f": 0,
+       "vecPositionOffset": {
+        "x": 0,
+        "y": 0
+       },
+       "unk_9d6e5b3": 0,
+       "unk_b3ec93": 0,
+       "unk_5698d08": 0,
+       "unk_77b5dc7": 0,
+       "unk_146ba45": 0,
+       "snoHeaderDisplayCondition": null
+      }
+     ],
+     "bGiveFirstTimeReward": 0,
+     "tFirstTimeReward": {
+      "__type__": "QuestReward",
+      "__typeHash__": 3387295447,
+      "snoTrackedReward": null
+     },
+     "arQuestItemsToRemove": [],
+     "snoFirstTimeRewardDisplayItem": null
+    }
+   ],
+   "dwAlternateTextPhaseUID": 4294967295,
+   "unk_f6ded77": {
+    "__type__": "UIImageHandleReference",
+    "__typeHash__": 1797021084,
+    "hImageHandle": 0
+   },
+   "unk_f84da79": {
+    "__type__": "UIImageHandleReference",
+    "__typeHash__": 1797021084,
+    "hImageHandle": 0
+   },
+   "snoAudioContext": null,
+   "unk_1907e03": 0,
+   "hOverrideIconTracked": 0,
+   "hOverrideIconUntracked": 0,
+   "snoOverrideParticleOverheadQuestProgressTracked": null,
+   "snoOverrideParticleOverheadQuestProgressUntracked": null,
+   "unk_564e7d5": 0,
+   "unk_eff642d": 0,
+   "unk_fc27941": 0,
+   "unk_e692de6": 0,
+   "dwBackgroundProgressBarSourceCallbackUID": 4294967295,
+   "dwForegroundProgressBarSourceCallbackUID": 4294967295,
+   "flProgressBarFlashThreshold": 0,
+   "unk_47f8481": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "unk_ed8215b": null,
+   "unk_2928f33": null
+  },
+  {
+   "__type__": "QuestPhase",
+   "__typeHash__": 1662164195,
+   "dwType": 1662164195,
+   "dwUID": 163,
+   "dwFlags": 16,
+   "dwRestrictions": 0,
+   "unk_baaed01": 0,
+   "unk_3b0b41a": null,
+   "eType": 0,
+   "arCallbackSets": [
+    {
+     "__type__": "QuestObjectiveSet",
+     "__typeHash__": 297390777,
+     "dwUID": 164,
+     "ptLink": [
+      {
+       "__type__": "QuestObjectiveSetLink",
+       "__typeHash__": 730988871,
+       "dwDestinationPhaseUID": 127,
+       "eLinkType": 1
+      }
+     ],
+     "arCallbacks": [
+      {
+       "__type__": "QuestCallback",
+       "__typeHash__": 3067360607,
+       "dwUID": 165,
+       "dwFlags": 0,
+       "nNeeded": 1,
+       "tScriptMessageMap": {
+        "__type__": "ScriptMessageMap",
+        "__typeHash__": 2935055576,
+        "eEventType": 36,
+        "dwListenerFlags": 0,
+        "snoCondition": null,
+        "unk_c3ba01d": 0,
+        "flCooldownSeconds": 0,
+        "arEventFilters": [
+         {
+          "__type__": "ScriptMessageMapFilter",
+          "__typeHash__": 3179414430,
+          "tKey": 334654326,
+          "eVariableType": 7,
+          "pMessageFilter": [
+           {
+            "__type__": "ScriptEventParamString",
+            "__typeHash__": 234160671,
+            "dwType": 234160671,
+            "eParamType": 6,
+            "dwStringHash": 0,
+            "szString": "SUMMON_BELIAL_PHASE"
+           }
+          ]
+         },
+         {
+          "__type__": "ScriptMessageMapFilter",
+          "__typeHash__": 3179414430,
+          "tKey": 2197444774,
+          "eVariableType": 1,
+          "pMessageFilter": [
+           {
+            "__type__": "ScriptEventParamAllowAny",
+            "__typeHash__": 1295852463,
+            "dwType": 1295852463,
+            "eParamType": 0
+           }
+          ]
+         },
+         {
+          "__type__": "ScriptMessageMapFilter",
+          "__typeHash__": 3179414430,
+          "tKey": 2344914334,
+          "eVariableType": 11,
+          "pMessageFilter": [
+           {
+            "__type__": "ScriptEventParamAllowAny",
+            "__typeHash__": 1295852463,
+            "dwType": 1295852463,
+            "eParamType": 0
+           }
+          ]
+         }
+        ],
+        "unk_492729e": [],
+        "dwEventEntryHash": 0
+       },
+       "eIndicatorType": 3,
+       "snoWorld": null,
+       "tRegionDefault": {
+        "__type__": "QuestCallbackRegion",
+        "__typeHash__": 2884204419,
+        "eType": 0,
+        "vPolygonPoints": [],
+        "vCenterPos": {
+         "x": 0,
+         "y": 0
+        },
+        "flRadius": 0,
+        "bValid": 0,
+        "bManuallySpecified": 0
+       },
+       "arRegionOverrides": [],
+       "nValidRegionOverrides": 0,
+       "arLevelAreas": [],
+       "arSubzones": [],
+       "eProgressDisplayStyle": 0,
+       "eProgressBarSource": 0,
+       "unk_301d18": 0,
+       "unk_896a0c5": {
+        "__type__": "UIImageHandleReference",
+        "__typeHash__": 1797021084,
+        "hImageHandle": 0
+       },
+       "unk_7dd76d1": 0,
+       "arSnonameTokens": [],
+       "szFontColorOverride": "",
+       "snoOptionalPreloadCondition": null,
+       "unk_9c1ea4f": 0,
+       "vecPositionOffset": {
+        "x": 0,
+        "y": 0
+       },
+       "unk_9d6e5b3": 0,
+       "unk_b3ec93": 0,
+       "unk_5698d08": 0,
+       "unk_77b5dc7": 0,
+       "unk_146ba45": 0,
+       "snoHeaderDisplayCondition": null
+      }
+     ],
+     "bGiveFirstTimeReward": 0,
+     "tFirstTimeReward": {
+      "__type__": "QuestReward",
+      "__typeHash__": 3387295447,
+      "snoTrackedReward": null
+     },
+     "arQuestItemsToRemove": [],
+     "snoFirstTimeRewardDisplayItem": null
+    },
+    {
+     "__type__": "QuestObjectiveSet",
+     "__typeHash__": 297390777,
+     "dwUID": 166,
+     "ptLink": [
+      {
+       "__type__": "QuestObjectiveSetLink",
+       "__typeHash__": 730988871,
+       "dwDestinationPhaseUID": 86,
+       "eLinkType": 1
+      }
+     ],
+     "arCallbacks": [
+      {
+       "__type__": "QuestCallback",
+       "__typeHash__": 3067360607,
+       "dwUID": 167,
+       "dwFlags": 0,
+       "nNeeded": 1,
+       "tScriptMessageMap": {
+        "__type__": "ScriptMessageMap",
+        "__typeHash__": 2935055576,
+        "eEventType": 36,
+        "dwListenerFlags": 0,
+        "snoCondition": null,
+        "unk_c3ba01d": 0,
+        "flCooldownSeconds": 0,
+        "arEventFilters": [
+         {
+          "__type__": "ScriptMessageMapFilter",
+          "__typeHash__": 3179414430,
+          "tKey": 334654326,
+          "eVariableType": 7,
+          "pMessageFilter": [
+           {
+            "__type__": "ScriptEventParamString",
+            "__typeHash__": 234160671,
+            "dwType": 234160671,
+            "eParamType": 6,
+            "dwStringHash": 0,
+            "szString": "S08 SPAWN BB BELIAL"
+           }
+          ]
+         },
+         {
+          "__type__": "ScriptMessageMapFilter",
+          "__typeHash__": 3179414430,
+          "tKey": 2197444774,
+          "eVariableType": 1,
+          "pMessageFilter": [
+           {
+            "__type__": "ScriptEventParamAllowAny",
+            "__typeHash__": 1295852463,
+            "dwType": 1295852463,
+            "eParamType": 0
+           }
+          ]
+         },
+         {
+          "__type__": "ScriptMessageMapFilter",
+          "__typeHash__": 3179414430,
+          "tKey": 2344914334,
+          "eVariableType": 11,
+          "pMessageFilter": [
+           {
+            "__type__": "ScriptEventParamAllowAny",
+            "__typeHash__": 1295852463,
+            "dwType": 1295852463,
+            "eParamType": 0
+           }
+          ]
+         }
+        ],
+        "unk_492729e": [],
+        "dwEventEntryHash": 0
+       },
+       "eIndicatorType": 3,
+       "snoWorld": null,
+       "tRegionDefault": {
+        "__type__": "QuestCallbackRegion",
+        "__typeHash__": 2884204419,
+        "eType": 0,
+        "vPolygonPoints": [],
+        "vCenterPos": {
+         "x": 0,
+         "y": 0
+        },
+        "flRadius": 0,
+        "bValid": 0,
+        "bManuallySpecified": 0
+       },
+       "arRegionOverrides": [],
+       "nValidRegionOverrides": 0,
+       "arLevelAreas": [],
+       "arSubzones": [],
+       "eProgressDisplayStyle": 0,
+       "eProgressBarSource": 0,
+       "unk_301d18": 0,
+       "unk_896a0c5": {
+        "__type__": "UIImageHandleReference",
+        "__typeHash__": 1797021084,
+        "hImageHandle": 0
+       },
+       "unk_7dd76d1": 0,
+       "arSnonameTokens": [],
+       "szFontColorOverride": "",
+       "snoOptionalPreloadCondition": null,
+       "unk_9c1ea4f": 0,
+       "vecPositionOffset": {
+        "x": 0,
+        "y": 0
+       },
+       "unk_9d6e5b3": 0,
+       "unk_b3ec93": 0,
+       "unk_5698d08": 0,
+       "unk_77b5dc7": 0,
+       "unk_146ba45": 0,
+       "snoHeaderDisplayCondition": null
+      }
+     ],
+     "bGiveFirstTimeReward": 0,
+     "tFirstTimeReward": {
+      "__type__": "QuestReward",
+      "__typeHash__": 3387295447,
+      "snoTrackedReward": null
+     },
+     "arQuestItemsToRemove": [],
+     "snoFirstTimeRewardDisplayItem": null
+    },
+    {
+     "__type__": "QuestObjectiveSet",
+     "__typeHash__": 297390777,
+     "dwUID": 168,
+     "ptLink": [],
+     "arCallbacks": [
+      {
+       "__type__": "QuestCallback",
+       "__typeHash__": 3067360607,
+       "dwUID": 169,
+       "dwFlags": 0,
+       "nNeeded": 1,
+       "tScriptMessageMap": {
+        "__type__": "ScriptMessageMap",
+        "__typeHash__": 2935055576,
+        "eEventType": 66,
+        "dwListenerFlags": 0,
+        "snoCondition": null,
+        "unk_c3ba01d": 0,
+        "flCooldownSeconds": 0,
+        "arEventFilters": [
+         {
+          "__type__": "ScriptMessageMapFilter",
+          "__typeHash__": 3179414430,
+          "tKey": 1056035579,
+          "eVariableType": 8,
+          "pMessageFilter": [
+           {
+            "__type__": "ScriptEventParamGameTime",
+            "__typeHash__": 2308255985,
+            "dwType": 2308255985,
+            "eParamType": 12,
+            "eFilterInequality": 0,
+            "flTime": 0
+           }
+          ]
+         }
+        ],
         "unk_492729e": [],
         "dwEventEntryHash": 0
        },

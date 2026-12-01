@@ -3,8 +3,8 @@
  "__snoID__": 2571322,
  "__type__": "ActorDefinition",
  "__typeHash__": 3085005858,
- "eType": 2,
- "dwFlags": 14680072,
+ "eType": 1,
+ "dwFlags": 283115528,
  "dwFlagsEx": 0,
  "snoAppearance": {
   "__raw__": 480540,
@@ -64,8 +64,8 @@
    "y": 0,
    "z": 0
   },
-  "wdHeight": 1.2200000286102295,
-  "wdRadius": 0.3799999952316284
+  "wdHeight": 3,
+  "wdRadius": 1
  },
  "aabbBounds": {
   "__type__": "AABB",
@@ -112,24 +112,32 @@
  },
  "ePickStyle": 0,
  "flAttachmentScaleFactor": 1,
- "eDefaultTeam": 1,
+ "eDefaultTeam": 19,
  "eCullingLevel": 0,
  "unk_b7a6ddf": 0,
- "flFadeCorpseTimeUntilFade": 10,
- "flFadeCorpseTime": 2,
+ "flFadeCorpseTimeUntilFade": 0,
+ "flFadeCorpseTime": 1,
  "aAbsoluteOrientation": 0,
- "flHitFlashPower": 2,
- "flHitFlashMultiplier": 0.5,
+ "flHitFlashPower": 1,
+ "flHitFlashMultiplier": 1,
  "flOverlayPower": 1,
- "eTopology": 1,
+ "eTopology": 9,
  "ptMsgTriggeredEvents": [],
  "ptPhysData": [
   {
    "__type__": "ActorPhysicsData",
    "__typeHash__": 1364074038,
-   "snoPhysics": null,
+   "snoPhysics": {
+    "__raw__": 1880,
+    "__group__": 28,
+    "__type__": "DT_SNO",
+    "__typeHash__": 2764331143,
+    "__targetFileName__": "base/meta/Physics/RagdollBreakable.phy",
+    "groupName": "Physics",
+    "name": "RagdollBreakable"
+   },
    "snoPartialRagdollPhysics": null,
-   "eMaterial": 0,
+   "eMaterial": 6,
    "flExplosionFactor": 1,
    "flWindFactor": 1,
    "flPartialRagdollResponsiveness": 0.5,
@@ -180,13 +188,29 @@
      "z": 0
     }
    },
-   "unk_3d328de": 1,
+   "unk_3d328de": 0,
    "unk_7a83a6d": 1,
    "bAffectsRagdoll": 0,
    "flStepUpHeight": 0.5,
-   "eNavBehavior": 1,
+   "eNavBehavior": 0,
    "flForceSimScaleFactor": 1,
-   "ptHitCollisionShapes": [],
+   "ptHitCollisionShapes": [
+    {
+     "__type__": "ActorHitCollisionShape",
+     "__typeHash__": 398282971,
+     "unk_20b45d7": 4294967295,
+     "eType": 0,
+     "flRadius": 0.75,
+     "flLength": 3,
+     "aPitch": 0,
+     "aYaw": 0,
+     "vBoneLocalOffset": {
+      "x": 0,
+      "y": 0,
+      "z": 1
+     }
+    }
+   ],
    "tProjectileSceneCollisionShape": {
     "__type__": "ActorHitCollisionShape",
     "__typeHash__": 398282971,
@@ -221,120 +245,330 @@
    "unk_7e60e04": 0
   }
  ],
- "eActorGizmoType": 57,
+ "eActorGizmoType": -1,
  "unk_8fbba9b": 0,
- "ptGizmoData": [
+ "ptGizmoData": [],
+ "ptMonsterData": [
   {
-   "__type__": "SwitchGizmoData",
-   "__typeHash__": 1500520594,
-   "dwType": 1500520594,
-   "fDisableNonFriendlyOperation": 0,
-   "fWalkToCenter": 0,
-   "fGizmoStartsDisabled": 0,
-   "unk_3245c42": 0,
-   "fUseStringListName": 1,
-   "fForceMinimapIcon": 0,
-   "flOperationRadius": 0.5,
-   "unk_d0b1df5": 0,
-   "flGizmoUseTime": 1,
-   "unk_c61db5a": 1,
-   "snoChannelingEffect": null,
-   "unk_2767229": 0,
-   "fGizmoShowProgressBar": 1,
-   "unk_6d9ebe1": 0,
-   "unk_5456245": 0,
-   "unk_af5815a": 0,
-   "snoOnClickEffect": null,
-   "snoPickedUpEffect": null,
-   "snoDropOnGroundEffect": null,
-   "tConditionData": {
-    "__type__": "GizmoConditionData",
-    "__typeHash__": 2664386791,
-    "snoGizmoCondition": {
-     "__raw__": 2569136,
-     "__group__": 51,
+   "__type__": "ActorMonsterData",
+   "__typeHash__": 797044827,
+   "eGender": 0,
+   "fIsNPC": 0,
+   "unk_7c902e4": 0,
+   "fIsMetaQuestTurnInNPC": 0,
+   "fIsAltMetaQuestTurnInNPC": 0,
+   "snoNPCOperateSound": null,
+   "snoNPCPowerOperate": null,
+   "flNPCInteractDistance": 2.5,
+   "flNPCInteractCancelDistance": 0,
+   "tNPCServiceData": {
+    "__type__": "NPCServiceData",
+    "__typeHash__": 3335434764,
+    "eServiceType": -1,
+    "eVendorType": -1,
+    "snoVendor": null,
+    "eCrafterType": -1,
+    "eMercenaryClass": -1,
+    "flPriceMarkup": 1,
+    "eCurrencyType": 0,
+    "unk_299f311": 0,
+    "snoClassPassiveReputation": null,
+    "eDruidSpiritType": -1,
+    "hSpiritIcon": 0,
+    "hSpiritBondIcon": 0,
+    "snoReputation": null
+   },
+   "fConvertsDamageToDamageStates": 0,
+   "unk_6bce993": [],
+   "unk_6b4a81d": 0,
+   "snoMonsterFamily": {
+    "__raw__": 1033383,
+    "__group__": 82,
+    "__type__": "DT_SNO",
+    "__typeHash__": 2764331143,
+    "__targetFileName__": "base/meta/MonsterFamily/Act_Boss_Andariel.mfm",
+    "groupName": "MonsterFamily",
+    "name": "Act_Boss_Andariel"
+   },
+   "szArchetype": 3675742128,
+   "eBaseElement": -1,
+   "snoMainHand": null,
+   "snoOffHand": null,
+   "unk_f8ee66e": 0,
+   "nGoldGranted": 0,
+   "unk_64df7b": 1,
+   "bForceLootDropOnDeath": 0,
+   "snoTreasureClass": {
+    "__raw__": 3857,
+    "__group__": 52,
+    "__type__": "DT_SNO",
+    "__typeHash__": 2764331143,
+    "groupName": "TreasureClass"
+   },
+   "snoTreasureClassElite": {
+    "__raw__": 3857,
+    "__group__": 52,
+    "__type__": "DT_SNO",
+    "__typeHash__": 2764331143,
+    "groupName": "TreasureClass"
+   },
+   "snoTreasureClassSuperElite": null,
+   "unk_c3861c3": 0,
+   "flSummonLifetime": 0,
+   "nSummonMaxConcurrent": 1,
+   "nSummonMaxTotal": 1,
+   "arAIBehaviors": [
+    {
+     "__raw__": 355963,
+     "__group__": 3,
      "__type__": "DT_SNO",
      "__typeHash__": 2764331143,
-     "__targetFileName__": "base/meta/Condition/Warplans_HasNode_BossLair_12.cnd",
-     "groupName": "Condition",
-     "name": "Warplans_HasNode_BossLair_12"
+     "groupName": "AiBehavior"
+    },
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "snoTreasureClassSummoned": null,
+   "bKillSummonsOnDeath": 0,
+   "snoSummonActor": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "arSummonActors": [],
+   "unk_43a5b25": [],
+   "bDisableRename": 0,
+   "tFixedAffixData": [
+    {
+     "__type__": "MonsterFixedAffixData",
+     "__typeHash__": 765028544,
+     "snoAffix": {
+      "__raw__": 674128,
+      "__group__": 107,
+      "__type__": "DT_SNO",
+      "__typeHash__": 2764331143,
+      "__targetFileName__": "base/meta/MonsterAffix/Suppressor.maf",
+      "groupName": "MonsterAffix",
+      "name": "Suppressor"
+     },
+     "nMinLevelReq": 0
+    },
+    {
+     "__type__": "MonsterFixedAffixData",
+     "__typeHash__": 765028544,
+     "snoAffix": null,
+     "nMinLevelReq": 10
+    },
+    {
+     "__type__": "MonsterFixedAffixData",
+     "__typeHash__": 765028544,
+     "snoAffix": null,
+     "nMinLevelReq": 20
+    },
+    {
+     "__type__": "MonsterFixedAffixData",
+     "__typeHash__": 765028544,
+     "snoAffix": null,
+     "nMinLevelReq": 30
     }
+   ],
+   "snoDisallowedAffixes": [],
+   "arForcedMonsterTags": [],
+   "eAITargetStyleNormal": 0,
+   "eAITargetStyleElite": 0,
+   "gbidAITargetingStyleNormal": null,
+   "gbidAITargetingStyleElite": null,
+   "dwLookAtTargetingFlags": 7,
+   "szInternalName": "",
+   "bDoesRetreat": 0,
+   "unk_50569ba": 0,
+   "dwCCImmunityFlags": 2527,
+   "snoMount": null,
+   "flMountScale": 1,
+   "vMountAttachOffset": {
+    "x": 0,
+    "y": 0,
+    "z": 0
    },
-   "snoPowerOperator": null,
-   "snoPowerOperate": null,
-   "snoPowerOperatorActive": null,
-   "snoPowerOperateActive": null,
-   "unk_359810e": 0,
-   "nCooldown": 0,
-   "unk_9c8478e": 0,
-   "bImmediatelyReusable": 0,
-   "unk_d45ed2d": 1,
-   "unk_f6b20b7": 0,
-   "unk_9c038ce": null,
-   "fCanRespawn": 0,
-   "hGizmoNotOperableReasonMsgLabel": 0,
-   "hGizmoOperateFlavorTextMsgLabel": 0,
-   "hGizmoOperateDescriptionMsgLabel": 0,
-   "flGizmoOperateOffset": 0,
-   "unk_ab58cd3": 0,
-   "unk_bc2c5f5": 0,
-   "unk_695b5e1": 0,
-   "unk_91a3966": 0,
-   "hGizmoChannelingLabel": 1634993031,
-   "unk_4be4371": 0,
-   "unk_920c13e": 2,
-   "unk_697e40a": 8,
-   "unk_8b8eac2": 0,
-   "unk_361e33e": 26,
-   "unk_88251d3": 0,
-   "tLockData": {
-    "__type__": "LockingGizmoData",
-    "__typeHash__": 1866279015,
-    "nGizmoLockItemCountRequiredToOperate": 1,
-    "snoGizmoLockItemRequiredToOperate": null,
-    "fGizmoLockItemConsumedOnOperation": 0,
-    "unk_496ba25": 0,
-    "fGizmoLockShowVagueItemRequiredMessage": 0,
-    "unk_dce555f": 0,
-    "eCurrencyType": -1,
-    "dwCurrencyAmount": 0,
-    "hGizmoLockLockedMsgLabel": 0
+   "snoPowerPossessed": null,
+   "snoFootsteps": null,
+   "eOverriddenMonsterRarity": 2,
+   "unk_7859c5b": 0,
+   "bIsWorldBoss": 0,
+   "unk_4b1672a": 0,
+   "unk_1e3ad71": 10,
+   "unk_2fc83ba": 3,
+   "unk_68f046c": 0,
+   "unk_e4c90d3": 0,
+   "unk_12ecd6a": 1,
+   "unk_c0565bf": 0,
+   "flHPScalarOverride": 4.75,
+   "flDamageScalarOverride": 1.3300000429153442,
+   "unk_c2cc767": null,
+   "snoStaggerPower": null,
+   "snoStaggerSettings": {
+    "__raw__": 1205997,
+    "__group__": 130,
+    "__type__": "DT_SNO",
+    "__typeHash__": 2764331143,
+    "__targetFileName__": "base/meta/Stagger/Boss_Default.stg",
+    "groupName": "Stagger",
+    "name": "Boss_Default"
    },
-   "tSwitchBehaviorData": {
-    "__type__": "SwitchBehaviorGizmoData",
-    "__typeHash__": 3205258018,
-    "eSwitchBehavior": -1
+   "snoBossObserver": {
+    "__raw__": 185952,
+    "__group__": 26,
+    "__type__": "DT_SNO",
+    "__typeHash__": 2764331143,
+    "__targetFileName__": "base/meta/Observer/observer_world_boss.obs",
+    "groupName": "Observer",
+    "name": "observer_world_boss"
    },
-   "fSwitchCanOperateMultipleTimes": 0
+   "unk_1627b04": 5,
+   "flBossCameraBiasFromPlayerMin": 0.25,
+   "flBossCameraBiasFromPlayerMax": 0.25,
+   "flBossCameraBiasDistanceMin": 5,
+   "flBossCameraBiasDistanceMax": 15,
+   "flBossCameraSmoothing": 0.5,
+   "flBossCameraMaxMoveRatePerSecond": 20,
+   "flBossCameraActivationRadius": 40,
+   "flBossCameraDectivationRadius": 45,
+   "flBossCameraZoomIntroTime": 3,
+   "flBossCameraZoomOutroTime": 3,
+   "unk_dec81bb": 2
   }
  ],
- "ptMonsterData": [],
  "ptCritterData": [],
  "ptPlayerData": [],
  "ptItemData": [],
- "ptCombatData": [],
- "ptDeathData": [],
- "ptEffectData": [],
- "ptProjData": [],
- "ptPropData": [
+ "ptCombatData": [
   {
-   "__type__": "ActorPropData",
-   "__typeHash__": 1245693876,
-   "fIsCorpse": 0,
-   "fIsTraversalExit": 0,
-   "eCrafterType": 0,
-   "fIsTraversalRope": 0,
-   "flTraversalRopeLength": 9
+   "__type__": "ActorCombatData",
+   "__typeHash__": 2114060201,
+   "snoHitBySoundTable": null,
+   "eWeaponHitsound": 0,
+   "arHitReactionOverrides": [
+    {
+     "__type__": "HitReactionOverride",
+     "__typeHash__": 1869689402,
+     "dwType": 1869689402,
+     "snoInputPower": {
+      "__raw__": 33472,
+      "__group__": 29,
+      "__type__": "DT_SNO",
+      "__typeHash__": 2764331143,
+      "__targetFileName__": "base/meta/Power/GetHit.pow",
+      "groupName": "Power",
+      "name": "GetHit"
+     },
+     "snoOverridePower": null
+    }
+   ],
+   "unk_5909501": 1,
+   "arJitterJoints": [],
+   "arRotationJoints": []
   }
  ],
- "ptMovingData": [],
- "ptBrainData": [],
+ "ptDeathData": [
+  {
+   "__type__": "ActorDeathData",
+   "__typeHash__": 4079759321,
+   "arDeathEffectGroups": [
+    null,
+    {
+     "__raw__": 154895,
+     "__group__": 14,
+     "__type__": "DT_SNO",
+     "__typeHash__": 2764331143,
+     "__targetFileName__": "base/meta/EffectGroup/actor_death_fire.efg",
+     "groupName": "EffectGroup",
+     "name": "actor_death_fire"
+    },
+    {
+     "__raw__": 279796,
+     "__group__": 14,
+     "__type__": "DT_SNO",
+     "__typeHash__": 2764331143,
+     "__targetFileName__": "base/meta/EffectGroup/actor_death_lightning.efg",
+     "groupName": "EffectGroup",
+     "name": "actor_death_lightning"
+    },
+    null,
+    {
+     "__raw__": 279798,
+     "__group__": 14,
+     "__type__": "DT_SNO",
+     "__typeHash__": 2764331143,
+     "__targetFileName__": "base/meta/EffectGroup/actor_death_poison.efg",
+     "groupName": "EffectGroup",
+     "name": "actor_death_poison"
+    },
+    {
+     "__raw__": 279797,
+     "__group__": 14,
+     "__type__": "DT_SNO",
+     "__typeHash__": 2764331143,
+     "__targetFileName__": "base/meta/EffectGroup/actor_death_shadow.efg",
+     "groupName": "EffectGroup",
+     "name": "actor_death_shadow"
+    },
+    {
+     "__raw__": 2264624,
+     "__group__": 14,
+     "__type__": "DT_SNO",
+     "__typeHash__": 2764331143,
+     "__targetFileName__": "base/meta/EffectGroup/actor_death_holy.efg",
+     "groupName": "EffectGroup",
+     "name": "actor_death_holy"
+    }
+   ],
+   "gbidActorResurrectDataOverride": null
+  }
+ ],
+ "ptEffectData": [],
+ "ptProjData": [],
+ "ptPropData": [],
+ "ptMovingData": [
+  {
+   "__type__": "ActorMovingData",
+   "__typeHash__": 754688451,
+   "fGenerateFootstepParticles": 0,
+   "unk_56d76cc": 0,
+   "fFastMovementUpdate": 0
+  }
+ ],
+ "ptBrainData": [
+  {
+   "__type__": "ActorBrainData",
+   "__typeHash__": 4031705439,
+   "eDefaultBrain": 2,
+   "eBehaviorType": 0,
+   "flRadiusTriggerRadius": 0,
+   "tRadiusTriggerIntervalRange": {
+    "rangeValue1": 0,
+    "rangeValue2": 0
+   },
+   "fRadiusTriggerOneShot": 0,
+   "tAIDisperseData": {
+    "__type__": "ActorAIDisperseData",
+    "__typeHash__": 1053813052,
+    "arTiers": []
+   },
+   "snoRetreatOverride": null
+  }
+ ],
  "ptServerData": [
   {
    "__type__": "ActorServerData",
    "__typeHash__": 3688169642,
    "snoScript": {
-    "__raw__": 2571329,
+    "__raw__": 2710462,
     "__group__": 35,
     "__type__": "DT_SNO",
     "__typeHash__": 2764331143,
@@ -425,7 +659,33 @@
    "eSheathPreference": 0
   }
  ],
- "ptSoundTableData": [],
+ "ptSoundTableData": [
+  {
+   "__type__": "ActorSoundTableData",
+   "__typeHash__": 2677649540,
+   "szMonsterCategory": 3321043346,
+   "bOverrideImportanceScore": 0,
+   "nImportanceScoreOverride": 50,
+   "snoRunSoundTable": null,
+   "snoWalkSoundTable": null,
+   "snoSlideSoundTable": null,
+   "snoLandSoundTable": null,
+   "snoNPCBarefootRunSoundTable": null,
+   "snoNPCBarefootWalkSoundTable": null,
+   "snoNPCBarefootSlideSoundTable": null,
+   "snoNPCBarefootLandSoundTable": null,
+   "snoNPCClothRunSoundTable": null,
+   "snoNPCClothWalkSoundTable": null,
+   "snoNPCClothSlideSoundTable": null,
+   "snoNPCClothLandSoundTable": null,
+   "snoNPCLeatherRunSoundTable": null,
+   "snoNPCLeatherWalkSoundTable": null,
+   "snoNPCLeatherSlideSoundTable": null,
+   "snoNPCLeatherLandSoundTable": null,
+   "snoVoiceSoundTable": null,
+   "arFoleyOverrides": []
+  }
+ ],
  "ptMountData": [],
  "ptPostprocessed": "0",
  "snoPrefabAttachment": null,
